@@ -6,6 +6,11 @@
 #
 # Set `featured: true` to put a paper on the homepage (the top 4 by year show).
 
+- title: "Adaptive Hydration-Shell ML/MM Simulations Recover Full ML Accuracy in Biomolecular Conformational Description"
+  authors: "H. Pande, Q. Zhu, H. Yu"
+  year: 2026
+  doi: "10.26434/chemrxiv.15011271/v2"
+
 - title: "Deep-Penetrating Transdermal Lipopeptide Liposomes for Sustained IL-17 Inhibition and Prevention of Psoriatic Recurrence"
   authors: "R. Cong, S. Zhou, L. Li, F. Li, J. Ren, Q. Zhu, H. Yang, J. Tu, X. Jiang, L. Jiang"
   journal: "Journal of the American Chemical Society"

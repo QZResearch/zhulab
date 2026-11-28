@@ -673,7 +673,11 @@ body.yu-lb-open { overflow: hidden; }
 .yu-lightbox {
   position: fixed;
   inset: 0;
-  z-index: 60;
+  /* Must beat Blowfish's site header, which is `fixed ... z-100`. Below that,
+     the header keeps painting over the overlay and — because it spans the full
+     width of the top strip — swallows every click aimed at the close button,
+     which sits at top:1rem inside that same strip. */
+  z-index: 110;
   display: none;
   align-items: center;
   justify-content: center;

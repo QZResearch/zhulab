@@ -1,5 +1,5 @@
 ---
-title: "PhD Position Available in My Research Group"
+title: "PhD Position Available in My Research Group (Recruited)"
 date: 2026-11-02
 tags: ["opportunities"]
 ---
